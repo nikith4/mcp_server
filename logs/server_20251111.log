@@ -1,0 +1,686 @@
+2025-11-11 14:57:31 - ZoopMCPServer - INFO - ================================================================================
+2025-11-11 14:57:31 - ZoopMCPServer - INFO - Zoop RC MCP Server v2 Starting Up
+2025-11-11 14:57:31 - ZoopMCPServer - INFO - ================================================================================
+2025-11-11 14:57:31 - ZoopMCPServer - INFO - Loaded environment from: /Users/nikithmajeti/Desktop/FastMCP_deploy/.env
+2025-11-11 14:57:31 - ZoopMCPServer - INFO - FastMCP server initialized
+2025-11-11 14:57:31 - ZoopMCPServer - INFO - Configuration loaded - Environment: test, API configured: True
+2025-11-11 14:57:31 - ZoopMCPServer - INFO - ================================================================================
+2025-11-11 14:57:31 - ZoopMCPServer - INFO - Starting FastMCP server with HTTP transport
+2025-11-11 14:57:31 - ZoopMCPServer - INFO - Logs will be written to: /Users/nikithmajeti/Desktop/FastMCP_deploy/logs
+2025-11-11 14:57:31 - ZoopMCPServer - INFO - ================================================================================
+2025-11-11 14:58:39 - ZoopMCPServer - INFO - verify_vehicle_registration called with: {'vehicle_number': 'KA27EN8348', 'task_id': None}
+2025-11-11 14:58:39 - ZoopMCPServer - DEBUG - Starting vehicle verification for: KA27EN8348
+2025-11-11 14:58:39 - ZoopMCPServer - DEBUG - Generated task_id: rc_verify_20251111_145839
+2025-11-11 14:58:39 - ZoopMCPServer - INFO - Calling Zoop API for vehicle: KA27EN8348
+2025-11-11 14:58:39 - ZoopMCPServer - DEBUG - API URL: https://test.zoop.one/api/v1/in/vehicle/rc/advance
+2025-11-11 14:58:39 - ZoopMCPServer - DEBUG - Request payload: {
+  "mode": "sync",
+  "data": {
+    "vehicle_registration_number": "KA27EN8348",
+    "consent": "Y",
+    "consent_text": "RC Advance is Verified by user"
+  },
+  "task_id": "rc_verify_20251111_145839"
+}
+2025-11-11 14:58:39 - ZoopMCPServer - INFO - Zoop API response received in 0.49s - Status: 200
+2025-11-11 14:58:39 - ZoopMCPServer - DEBUG - API Response: {
+  "request_id": "433e6caf-bc21-42e1-a799-766a571bc258",
+  "task_id": "rc_verify_20251111_145839",
+  "group_id": "51e1e5ab-a307-4d7d-9949-44835739c693",
+  "success": true,
+  "response_code": "100",
+  "response_message": "Valid Authentication",
+  "metadata": {
+    "billable": "Y"
+  },
+  "result": {
+    "rc_blacklist_status": "NA",
+    "body_type_description": "MOTORCYCLE",
+    "rc_chassis_number": "ME3U3S5C2KK734111",
+    "father_name": "ABDULSATTAR",
+    "financer": "NA",
+    "insurance": {
+      "company": "Liberty General Insurance Limited",
+      "company_id": "NA",
+      "expiry_date": "08-Oct-2024",
+      "policy_number": "201250020219800199500001"
+    },
+    "national_permit_expiry_date": "NA",
+    "national_permit_issued_by": "NA",
+    "national_permit_number": "NA",
+    "norms_description": "BHARAT STAGE IV",
+    "vehicle_owner_number": "1",
+    "user_first_name": "NA",
+    "user_second_name": "NA",
+    "pincode": "NA",
+    "user_permanent_address": "JANATA COLONY,MOULALI GUDDA, SHIGGAON TOWN AND TALUK SHIGGAON, Haveri Karnataka 581205",
+    "rc_engine_number": "U3S5C2KK663913",
+    "rc_expiry_date": "23-Oct-2034",
+    "rc_fit_upto": "23-Oct-2034",
+    "rc_noc_details": "NA",
+    "rc_permit_expiry_date": "NA",
+    "rc_permit_issued_date": "NA",
+    "rc_permit_number": "NA",
+    "rc_permit_start_date": "NA",
+    "rc_permit_type": "NA",
+    "rc_pucc_expiry_date": "NA",
+    "rc_pucc_no": "NA",
+    "rc_registration_date": "24-Oct-2019",
+    "rc_registration_location": "HAVERI RTO, Karnataka",
+    "rc_registration_number": "KA27EN8348",
+    "rc_state_code": "KA",
+    "rc_status": "ACTIVE",
+    "rc_status_as_on": "11-Nov-2025",
+    "rc_tax_upto": "LTT",
+    "rc_source": "C",
+    "user_name": "ABDULLIYAKHAT SOUDAGAR ",
+    "user_present_address": "JANATA COLONY,MOULALI GUDDA, SHIGGAON TOWN AND TALUK SHIGGAON, Haveri Karnataka 581205",
+    "vehicle_category": "2WN",
+    "vehicle_class_description": "M-Cycle/Scooter(2WN)",
+    "vehicle_color": "SIGNALS STORMRIDER S",
+    "vehicle_cubic_capacity": "346",
+    "vehicle_fuel_description": "PETROL",
+    "vehicle_gross_weight": "350",
+    "vehicle_make_model": "CLASSIC 350 ABS",
+    "vehicle_maker_description": "ROYAL-ENFIELD (UNIT OF EICHER LTD)",
+    "vehicle_manufactured_date": "09/2019",
+    "vehicle_number_of_cylinders": "1",
+    "vehicle_seating_capacity": "2",
+    "vehicle_sleeper_capacity": "0",
+    "vehicle_stand_capacity": "0",
+    "vehicle_unladen_weight": "194",
+    "vehicle_wheelbase": "1390",
+    "vehicle_type": "2W",
+    "rc_commercial_status": "NO",
+    "rc_rto_code": "KA-27",
+    "vehicle_financed": "NA",
+    "month_year_remaining_for_insurance_exp": "1 years 1 months",
+    "insurance_expired": "Y",
+    "vehicle_fitness_expired": "N",
+    "vehicle_age": "6 years 0 months",
+    "city": "Haveri",
+    "state": "KARNATAKA",
+    "invoice_info": {
+      "purchase_date": "NA",
+      "purchase_amount": "NA",
+      "dealer_name": "NA",
+      "dealer_address": "NA"
+    },
+    "pdf_profile_file": "NA",
+    "vehicle_category_description": "TW"
+  },
+  "request_timestamp": "2025-11-11T09:28:39.611Z",
+  "response_timestamp": "2025-11-11T09:28:40.032Z"
+}
+2025-11-11 14:58:39 - ZoopMCPServer - INFO - ✅ Vehicle verified successfully: KA27EN8348
+2025-11-11 14:58:39 - ZoopMCPServer - INFO -   Owner: ABDULLIYAKHAT SOUDAGAR 
+2025-11-11 14:58:39 - ZoopMCPServer - INFO -   Vehicle: CLASSIC 350 ABS
+2025-11-11 15:03:20 - ZoopMCPServer - INFO - verify_vehicle_registration called with: {'vehicle_number': 'KA27EN8348', 'task_id': None}
+2025-11-11 15:03:20 - ZoopMCPServer - DEBUG - Starting vehicle verification for: KA27EN8348
+2025-11-11 15:03:20 - ZoopMCPServer - DEBUG - Generated task_id: rc_verify_20251111_150320
+2025-11-11 15:03:20 - ZoopMCPServer - INFO - Calling Zoop API for vehicle: KA27EN8348
+2025-11-11 15:03:20 - ZoopMCPServer - DEBUG - API URL: https://test.zoop.one/api/v1/in/vehicle/rc/advance
+2025-11-11 15:03:20 - ZoopMCPServer - DEBUG - Request payload: {
+  "mode": "sync",
+  "data": {
+    "vehicle_registration_number": "KA27EN8348",
+    "consent": "Y",
+    "consent_text": "RC Advance is Verified by user"
+  },
+  "task_id": "rc_verify_20251111_150320"
+}
+2025-11-11 15:03:21 - ZoopMCPServer - INFO - Zoop API response received in 0.63s - Status: 200
+2025-11-11 15:03:21 - ZoopMCPServer - DEBUG - API Response: {
+  "request_id": "9d56df46-4e23-4cd8-aa18-4f209178e4fc",
+  "task_id": "rc_verify_20251111_150320",
+  "group_id": "ad158ffc-a349-4ac4-8e36-1da4e1a0b6f0",
+  "success": true,
+  "response_code": "100",
+  "response_message": "Valid Authentication",
+  "metadata": {
+    "billable": "Y"
+  },
+  "result": {
+    "rc_blacklist_status": "NA",
+    "body_type_description": "MOTORCYCLE",
+    "rc_chassis_number": "ME3U3S5C2KK734111",
+    "father_name": "ABDULSATTAR",
+    "financer": "NA",
+    "insurance": {
+      "company": "Liberty General Insurance Limited",
+      "company_id": "NA",
+      "expiry_date": "08-Oct-2024",
+      "policy_number": "201250020219800199500001"
+    },
+    "national_permit_expiry_date": "NA",
+    "national_permit_issued_by": "NA",
+    "national_permit_number": "NA",
+    "norms_description": "BHARAT STAGE IV",
+    "vehicle_owner_number": "1",
+    "user_first_name": "NA",
+    "user_second_name": "NA",
+    "pincode": "NA",
+    "user_permanent_address": "JANATA COLONY,MOULALI GUDDA, SHIGGAON TOWN AND TALUK SHIGGAON, Haveri Karnataka 581205",
+    "rc_engine_number": "U3S5C2KK663913",
+    "rc_expiry_date": "23-Oct-2034",
+    "rc_fit_upto": "23-Oct-2034",
+    "rc_noc_details": "NA",
+    "rc_permit_expiry_date": "NA",
+    "rc_permit_issued_date": "NA",
+    "rc_permit_number": "NA",
+    "rc_permit_start_date": "NA",
+    "rc_permit_type": "NA",
+    "rc_pucc_expiry_date": "NA",
+    "rc_pucc_no": "NA",
+    "rc_registration_date": "24-Oct-2019",
+    "rc_registration_location": "HAVERI RTO, Karnataka",
+    "rc_registration_number": "KA27EN8348",
+    "rc_state_code": "KA",
+    "rc_status": "ACTIVE",
+    "rc_status_as_on": "11-Nov-2025",
+    "rc_tax_upto": "LTT",
+    "rc_source": "C",
+    "user_name": "ABDULLIYAKHAT SOUDAGAR ",
+    "user_present_address": "JANATA COLONY,MOULALI GUDDA, SHIGGAON TOWN AND TALUK SHIGGAON, Haveri Karnataka 581205",
+    "vehicle_category": "2WN",
+    "vehicle_class_description": "M-Cycle/Scooter(2WN)",
+    "vehicle_color": "SIGNALS STORMRIDER S",
+    "vehicle_cubic_capacity": "346",
+    "vehicle_fuel_description": "PETROL",
+    "vehicle_gross_weight": "350",
+    "vehicle_make_model": "CLASSIC 350 ABS",
+    "vehicle_maker_description": "ROYAL-ENFIELD (UNIT OF EICHER LTD)",
+    "vehicle_manufactured_date": "09/2019",
+    "vehicle_number_of_cylinders": "1",
+    "vehicle_seating_capacity": "2",
+    "vehicle_sleeper_capacity": "0",
+    "vehicle_stand_capacity": "0",
+    "vehicle_unladen_weight": "194",
+    "vehicle_wheelbase": "1390",
+    "vehicle_type": "2W",
+    "rc_commercial_status": "NO",
+    "rc_rto_code": "KA-27",
+    "vehicle_financed": "NA",
+    "month_year_remaining_for_insurance_exp": "1 years 1 months",
+    "insurance_expired": "Y",
+    "vehicle_fitness_expired": "N",
+    "vehicle_age": "6 years 0 months",
+    "city": "Haveri",
+    "state": "KARNATAKA",
+    "invoice_info": {
+      "purchase_date": "NA",
+      "purchase_amount": "NA",
+      "dealer_name": "NA",
+      "dealer_address": "NA"
+    },
+    "pdf_profile_file": "NA",
+    "vehicle_category_description": "TW"
+  },
+  "request_timestamp": "2025-11-11T09:33:20.944Z",
+  "response_timestamp": "2025-11-11T09:33:21.472Z"
+}
+2025-11-11 15:03:21 - ZoopMCPServer - INFO - ✅ Vehicle verified successfully: KA27EN8348
+2025-11-11 15:03:21 - ZoopMCPServer - INFO -   Owner: ABDULLIYAKHAT SOUDAGAR 
+2025-11-11 15:03:21 - ZoopMCPServer - INFO -   Vehicle: CLASSIC 350 ABS
+2025-11-11 15:03:44 - ZoopMCPServer - INFO - verify_vehicle_registration called with: {'vehicle_number': 'KA27EN8348', 'task_id': None}
+2025-11-11 15:03:44 - ZoopMCPServer - DEBUG - Starting vehicle verification for: KA27EN8348
+2025-11-11 15:03:44 - ZoopMCPServer - DEBUG - Generated task_id: rc_verify_20251111_150344
+2025-11-11 15:03:44 - ZoopMCPServer - INFO - Calling Zoop API for vehicle: KA27EN8348
+2025-11-11 15:03:44 - ZoopMCPServer - DEBUG - API URL: https://test.zoop.one/api/v1/in/vehicle/rc/advance
+2025-11-11 15:03:44 - ZoopMCPServer - DEBUG - Request payload: {
+  "mode": "sync",
+  "data": {
+    "vehicle_registration_number": "KA27EN8348",
+    "consent": "Y",
+    "consent_text": "RC Advance is Verified by user"
+  },
+  "task_id": "rc_verify_20251111_150344"
+}
+2025-11-11 15:03:45 - ZoopMCPServer - INFO - Zoop API response received in 0.57s - Status: 200
+2025-11-11 15:03:45 - ZoopMCPServer - DEBUG - API Response: {
+  "request_id": "01700f13-fb31-456c-9603-63aa88963226",
+  "task_id": "rc_verify_20251111_150344",
+  "group_id": "6fb759cb-9ae4-41e3-8114-e05c88e9a94a",
+  "success": true,
+  "response_code": "100",
+  "response_message": "Valid Authentication",
+  "metadata": {
+    "billable": "Y"
+  },
+  "result": {
+    "rc_blacklist_status": "NA",
+    "body_type_description": "MOTORCYCLE",
+    "rc_chassis_number": "ME3U3S5C2KK734111",
+    "father_name": "ABDULSATTAR",
+    "financer": "NA",
+    "insurance": {
+      "company": "Liberty General Insurance Limited",
+      "company_id": "NA",
+      "expiry_date": "08-Oct-2024",
+      "policy_number": "201250020219800199500001"
+    },
+    "national_permit_expiry_date": "NA",
+    "national_permit_issued_by": "NA",
+    "national_permit_number": "NA",
+    "norms_description": "BHARAT STAGE IV",
+    "vehicle_owner_number": "1",
+    "user_first_name": "NA",
+    "user_second_name": "NA",
+    "pincode": "NA",
+    "user_permanent_address": "JANATA COLONY,MOULALI GUDDA, SHIGGAON TOWN AND TALUK SHIGGAON, Haveri Karnataka 581205",
+    "rc_engine_number": "U3S5C2KK663913",
+    "rc_expiry_date": "23-Oct-2034",
+    "rc_fit_upto": "23-Oct-2034",
+    "rc_noc_details": "NA",
+    "rc_permit_expiry_date": "NA",
+    "rc_permit_issued_date": "NA",
+    "rc_permit_number": "NA",
+    "rc_permit_start_date": "NA",
+    "rc_permit_type": "NA",
+    "rc_pucc_expiry_date": "NA",
+    "rc_pucc_no": "NA",
+    "rc_registration_date": "24-Oct-2019",
+    "rc_registration_location": "HAVERI RTO, Karnataka",
+    "rc_registration_number": "KA27EN8348",
+    "rc_state_code": "KA",
+    "rc_status": "ACTIVE",
+    "rc_status_as_on": "11-Nov-2025",
+    "rc_tax_upto": "LTT",
+    "rc_source": "C",
+    "user_name": "ABDULLIYAKHAT SOUDAGAR ",
+    "user_present_address": "JANATA COLONY,MOULALI GUDDA, SHIGGAON TOWN AND TALUK SHIGGAON, Haveri Karnataka 581205",
+    "vehicle_category": "2WN",
+    "vehicle_class_description": "M-Cycle/Scooter(2WN)",
+    "vehicle_color": "SIGNALS STORMRIDER S",
+    "vehicle_cubic_capacity": "346",
+    "vehicle_fuel_description": "PETROL",
+    "vehicle_gross_weight": "350",
+    "vehicle_make_model": "CLASSIC 350 ABS",
+    "vehicle_maker_description": "ROYAL-ENFIELD (UNIT OF EICHER LTD)",
+    "vehicle_manufactured_date": "09/2019",
+    "vehicle_number_of_cylinders": "1",
+    "vehicle_seating_capacity": "2",
+    "vehicle_sleeper_capacity": "0",
+    "vehicle_stand_capacity": "0",
+    "vehicle_unladen_weight": "194",
+    "vehicle_wheelbase": "1390",
+    "vehicle_type": "2W",
+    "rc_commercial_status": "NO",
+    "rc_rto_code": "KA-27",
+    "vehicle_financed": "NA",
+    "month_year_remaining_for_insurance_exp": "1 years 1 months",
+    "insurance_expired": "Y",
+    "vehicle_fitness_expired": "N",
+    "vehicle_age": "6 years 0 months",
+    "city": "Haveri",
+    "state": "KARNATAKA",
+    "invoice_info": {
+      "purchase_date": "NA",
+      "purchase_amount": "NA",
+      "dealer_name": "NA",
+      "dealer_address": "NA"
+    },
+    "pdf_profile_file": "NA",
+    "vehicle_category_description": "TW"
+  },
+  "request_timestamp": "2025-11-11T09:33:45.151Z",
+  "response_timestamp": "2025-11-11T09:33:45.629Z"
+}
+2025-11-11 15:03:45 - ZoopMCPServer - INFO - ✅ Vehicle verified successfully: KA27EN8348
+2025-11-11 15:03:45 - ZoopMCPServer - INFO -   Owner: ABDULLIYAKHAT SOUDAGAR 
+2025-11-11 15:03:45 - ZoopMCPServer - INFO -   Vehicle: CLASSIC 350 ABS
+2025-11-11 15:03:56 - ZoopMCPServer - INFO - verify_vehicle_registration called with: {'vehicle_number': 'KA27EN8348', 'task_id': None}
+2025-11-11 15:03:56 - ZoopMCPServer - DEBUG - Starting vehicle verification for: KA27EN8348
+2025-11-11 15:03:56 - ZoopMCPServer - DEBUG - Generated task_id: rc_verify_20251111_150356
+2025-11-11 15:03:56 - ZoopMCPServer - INFO - Calling Zoop API for vehicle: KA27EN8348
+2025-11-11 15:03:56 - ZoopMCPServer - DEBUG - API URL: https://test.zoop.one/api/v1/in/vehicle/rc/advance
+2025-11-11 15:03:56 - ZoopMCPServer - DEBUG - Request payload: {
+  "mode": "sync",
+  "data": {
+    "vehicle_registration_number": "KA27EN8348",
+    "consent": "Y",
+    "consent_text": "RC Advance is Verified by user"
+  },
+  "task_id": "rc_verify_20251111_150356"
+}
+2025-11-11 15:03:57 - ZoopMCPServer - INFO - Zoop API response received in 0.59s - Status: 200
+2025-11-11 15:03:57 - ZoopMCPServer - DEBUG - API Response: {
+  "request_id": "c9f20d79-ddf6-41a6-89fb-ddc690c8a5cd",
+  "task_id": "rc_verify_20251111_150356",
+  "group_id": "bd912387-9f6f-44e0-8a68-bab584e64da3",
+  "success": true,
+  "response_code": "100",
+  "response_message": "Valid Authentication",
+  "metadata": {
+    "billable": "Y"
+  },
+  "result": {
+    "rc_blacklist_status": "NA",
+    "body_type_description": "MOTORCYCLE",
+    "rc_chassis_number": "ME3U3S5C2KK734111",
+    "father_name": "ABDULSATTAR",
+    "financer": "NA",
+    "insurance": {
+      "company": "Liberty General Insurance Limited",
+      "company_id": "NA",
+      "expiry_date": "08-Oct-2024",
+      "policy_number": "201250020219800199500001"
+    },
+    "national_permit_expiry_date": "NA",
+    "national_permit_issued_by": "NA",
+    "national_permit_number": "NA",
+    "norms_description": "BHARAT STAGE IV",
+    "vehicle_owner_number": "1",
+    "user_first_name": "NA",
+    "user_second_name": "NA",
+    "pincode": "NA",
+    "user_permanent_address": "JANATA COLONY,MOULALI GUDDA, SHIGGAON TOWN AND TALUK SHIGGAON, Haveri Karnataka 581205",
+    "rc_engine_number": "U3S5C2KK663913",
+    "rc_expiry_date": "23-Oct-2034",
+    "rc_fit_upto": "23-Oct-2034",
+    "rc_noc_details": "NA",
+    "rc_permit_expiry_date": "NA",
+    "rc_permit_issued_date": "NA",
+    "rc_permit_number": "NA",
+    "rc_permit_start_date": "NA",
+    "rc_permit_type": "NA",
+    "rc_pucc_expiry_date": "NA",
+    "rc_pucc_no": "NA",
+    "rc_registration_date": "24-Oct-2019",
+    "rc_registration_location": "HAVERI RTO, Karnataka",
+    "rc_registration_number": "KA27EN8348",
+    "rc_state_code": "KA",
+    "rc_status": "ACTIVE",
+    "rc_status_as_on": "11-Nov-2025",
+    "rc_tax_upto": "LTT",
+    "rc_source": "C",
+    "user_name": "ABDULLIYAKHAT SOUDAGAR ",
+    "user_present_address": "JANATA COLONY,MOULALI GUDDA, SHIGGAON TOWN AND TALUK SHIGGAON, Haveri Karnataka 581205",
+    "vehicle_category": "2WN",
+    "vehicle_class_description": "M-Cycle/Scooter(2WN)",
+    "vehicle_color": "SIGNALS STORMRIDER S",
+    "vehicle_cubic_capacity": "346",
+    "vehicle_fuel_description": "PETROL",
+    "vehicle_gross_weight": "350",
+    "vehicle_make_model": "CLASSIC 350 ABS",
+    "vehicle_maker_description": "ROYAL-ENFIELD (UNIT OF EICHER LTD)",
+    "vehicle_manufactured_date": "09/2019",
+    "vehicle_number_of_cylinders": "1",
+    "vehicle_seating_capacity": "2",
+    "vehicle_sleeper_capacity": "0",
+    "vehicle_stand_capacity": "0",
+    "vehicle_unladen_weight": "194",
+    "vehicle_wheelbase": "1390",
+    "vehicle_type": "2W",
+    "rc_commercial_status": "NO",
+    "rc_rto_code": "KA-27",
+    "vehicle_financed": "NA",
+    "month_year_remaining_for_insurance_exp": "1 years 1 months",
+    "insurance_expired": "Y",
+    "vehicle_fitness_expired": "N",
+    "vehicle_age": "6 years 0 months",
+    "city": "Haveri",
+    "state": "KARNATAKA",
+    "invoice_info": {
+      "purchase_date": "NA",
+      "purchase_amount": "NA",
+      "dealer_name": "NA",
+      "dealer_address": "NA"
+    },
+    "pdf_profile_file": "NA",
+    "vehicle_category_description": "TW"
+  },
+  "request_timestamp": "2025-11-11T09:33:56.892Z",
+  "response_timestamp": "2025-11-11T09:33:57.409Z"
+}
+2025-11-11 15:03:57 - ZoopMCPServer - INFO - ✅ Vehicle verified successfully: KA27EN8348
+2025-11-11 15:03:57 - ZoopMCPServer - INFO -   Owner: ABDULLIYAKHAT SOUDAGAR 
+2025-11-11 15:03:57 - ZoopMCPServer - INFO -   Vehicle: CLASSIC 350 ABS
+2025-11-11 15:07:15 - ZoopMCPServer - INFO - verify_vehicle_registration called with: {'vehicle_number': 'KA27EN8348', 'task_id': None}
+2025-11-11 15:07:15 - ZoopMCPServer - DEBUG - Starting vehicle verification for: KA27EN8348
+2025-11-11 15:07:15 - ZoopMCPServer - DEBUG - Generated task_id: rc_verify_20251111_150715
+2025-11-11 15:07:15 - ZoopMCPServer - INFO - Calling Zoop API for vehicle: KA27EN8348
+2025-11-11 15:07:15 - ZoopMCPServer - DEBUG - API URL: https://test.zoop.one/api/v1/in/vehicle/rc/advance
+2025-11-11 15:07:15 - ZoopMCPServer - DEBUG - Request payload: {
+  "mode": "sync",
+  "data": {
+    "vehicle_registration_number": "KA27EN8348",
+    "consent": "Y",
+    "consent_text": "RC Advance is Verified by user"
+  },
+  "task_id": "rc_verify_20251111_150715"
+}
+2025-11-11 15:07:15 - ZoopMCPServer - INFO - Zoop API response received in 0.60s - Status: 200
+2025-11-11 15:07:15 - ZoopMCPServer - DEBUG - API Response: {
+  "request_id": "f2636ae7-a1cd-4477-8e7b-9581db973db5",
+  "task_id": "rc_verify_20251111_150715",
+  "group_id": "f44b4551-5f5c-41ec-9f00-9846a83b4d04",
+  "success": true,
+  "response_code": "100",
+  "response_message": "Valid Authentication",
+  "metadata": {
+    "billable": "Y"
+  },
+  "result": {
+    "rc_blacklist_status": "NA",
+    "body_type_description": "MOTORCYCLE",
+    "rc_chassis_number": "ME3U3S5C2KK734111",
+    "father_name": "ABDULSATTAR",
+    "financer": "NA",
+    "insurance": {
+      "company": "Liberty General Insurance Limited",
+      "company_id": "NA",
+      "expiry_date": "08-Oct-2024",
+      "policy_number": "201250020219800199500001"
+    },
+    "national_permit_expiry_date": "NA",
+    "national_permit_issued_by": "NA",
+    "national_permit_number": "NA",
+    "norms_description": "BHARAT STAGE IV",
+    "vehicle_owner_number": "1",
+    "user_first_name": "NA",
+    "user_second_name": "NA",
+    "pincode": "NA",
+    "user_permanent_address": "JANATA COLONY,MOULALI GUDDA, SHIGGAON TOWN AND TALUK SHIGGAON, Haveri Karnataka 581205",
+    "rc_engine_number": "U3S5C2KK663913",
+    "rc_expiry_date": "23-Oct-2034",
+    "rc_fit_upto": "23-Oct-2034",
+    "rc_noc_details": "NA",
+    "rc_permit_expiry_date": "NA",
+    "rc_permit_issued_date": "NA",
+    "rc_permit_number": "NA",
+    "rc_permit_start_date": "NA",
+    "rc_permit_type": "NA",
+    "rc_pucc_expiry_date": "NA",
+    "rc_pucc_no": "NA",
+    "rc_registration_date": "24-Oct-2019",
+    "rc_registration_location": "HAVERI RTO, Karnataka",
+    "rc_registration_number": "KA27EN8348",
+    "rc_state_code": "KA",
+    "rc_status": "ACTIVE",
+    "rc_status_as_on": "11-Nov-2025",
+    "rc_tax_upto": "LTT",
+    "rc_source": "C",
+    "user_name": "ABDULLIYAKHAT SOUDAGAR ",
+    "user_present_address": "JANATA COLONY,MOULALI GUDDA, SHIGGAON TOWN AND TALUK SHIGGAON, Haveri Karnataka 581205",
+    "vehicle_category": "2WN",
+    "vehicle_class_description": "M-Cycle/Scooter(2WN)",
+    "vehicle_color": "SIGNALS STORMRIDER S",
+    "vehicle_cubic_capacity": "346",
+    "vehicle_fuel_description": "PETROL",
+    "vehicle_gross_weight": "350",
+    "vehicle_make_model": "CLASSIC 350 ABS",
+    "vehicle_maker_description": "ROYAL-ENFIELD (UNIT OF EICHER LTD)",
+    "vehicle_manufactured_date": "09/2019",
+    "vehicle_number_of_cylinders": "1",
+    "vehicle_seating_capacity": "2",
+    "vehicle_sleeper_capacity": "0",
+    "vehicle_stand_capacity": "0",
+    "vehicle_unladen_weight": "194",
+    "vehicle_wheelbase": "1390",
+    "vehicle_type": "2W",
+    "rc_commercial_status": "NO",
+    "rc_rto_code": "KA-27",
+    "vehicle_financed": "NA",
+    "month_year_remaining_for_insurance_exp": "1 years 1 months",
+    "insurance_expired": "Y",
+    "vehicle_fitness_expired": "N",
+    "vehicle_age": "6 years 0 months",
+    "city": "Haveri",
+    "state": "KARNATAKA",
+    "invoice_info": {
+      "purchase_date": "NA",
+      "purchase_amount": "NA",
+      "dealer_name": "NA",
+      "dealer_address": "NA"
+    },
+    "pdf_profile_file": "NA",
+    "vehicle_category_description": "TW"
+  },
+  "request_timestamp": "2025-11-11T09:37:15.392Z",
+  "response_timestamp": "2025-11-11T09:37:15.899Z"
+}
+2025-11-11 15:07:15 - ZoopMCPServer - INFO - ✅ Vehicle verified successfully: KA27EN8348
+2025-11-11 15:07:15 - ZoopMCPServer - INFO -   Owner: ABDULLIYAKHAT SOUDAGAR 
+2025-11-11 15:07:15 - ZoopMCPServer - INFO -   Vehicle: CLASSIC 350 ABS
+2025-11-11 15:07:32 - ZoopMCPServer - INFO - verify_vehicle_registration called with: {'vehicle_number': 'KA27EN8438', 'task_id': None}
+2025-11-11 15:07:32 - ZoopMCPServer - DEBUG - Starting vehicle verification for: KA27EN8438
+2025-11-11 15:07:32 - ZoopMCPServer - DEBUG - Generated task_id: rc_verify_20251111_150732
+2025-11-11 15:07:32 - ZoopMCPServer - INFO - Calling Zoop API for vehicle: KA27EN8438
+2025-11-11 15:07:32 - ZoopMCPServer - DEBUG - API URL: https://test.zoop.one/api/v1/in/vehicle/rc/advance
+2025-11-11 15:07:32 - ZoopMCPServer - DEBUG - Request payload: {
+  "mode": "sync",
+  "data": {
+    "vehicle_registration_number": "KA27EN8438",
+    "consent": "Y",
+    "consent_text": "RC Advance is Verified by user"
+  },
+  "task_id": "rc_verify_20251111_150732"
+}
+2025-11-11 15:07:33 - ZoopMCPServer - INFO - Zoop API response received in 0.60s - Status: 503
+2025-11-11 15:07:33 - ZoopMCPServer - ERROR - HTTP Error for vehicle KA27EN8438: 503
+2025-11-11 15:07:33 - ZoopMCPServer - ERROR - Response: {"request_id":"8de44ff4-6ddd-4085-9050-b3590db69d4e","task_id":"rc_verify_20251111_150732","group_id":"5f4602f5-80cf-40c3-9d82-edaed0e79735","success":false,"response_code":"108","response_message":"Source Error","metadata":{"billable":"N"},"result":null,"request_timestamp":"2025-11-11T09:37:32.875Z","response_timestamp":"2025-11-11T09:37:33.318Z"}
+2025-11-11 15:07:34 - ZoopMCPServer - INFO - verify_vehicle_registration called with: {'vehicle_number': 'KA27EN8438', 'task_id': None}
+2025-11-11 15:07:34 - ZoopMCPServer - DEBUG - Starting vehicle verification for: KA27EN8438
+2025-11-11 15:07:34 - ZoopMCPServer - DEBUG - Generated task_id: rc_verify_20251111_150734
+2025-11-11 15:07:34 - ZoopMCPServer - INFO - Calling Zoop API for vehicle: KA27EN8438
+2025-11-11 15:07:34 - ZoopMCPServer - DEBUG - API URL: https://test.zoop.one/api/v1/in/vehicle/rc/advance
+2025-11-11 15:07:34 - ZoopMCPServer - DEBUG - Request payload: {
+  "mode": "sync",
+  "data": {
+    "vehicle_registration_number": "KA27EN8438",
+    "consent": "Y",
+    "consent_text": "RC Advance is Verified by user"
+  },
+  "task_id": "rc_verify_20251111_150734"
+}
+2025-11-11 15:07:35 - ZoopMCPServer - INFO - Zoop API response received in 0.72s - Status: 503
+2025-11-11 15:07:35 - ZoopMCPServer - ERROR - HTTP Error for vehicle KA27EN8438: 503
+2025-11-11 15:07:35 - ZoopMCPServer - ERROR - Response: {"request_id":"e010118a-3d72-433c-b918-93f29f42ad5d","task_id":"rc_verify_20251111_150734","group_id":"3f830c04-c60f-4ad6-83f7-6853e9f01523","success":false,"response_code":"108","response_message":"Source Error","metadata":{"billable":"N"},"result":null,"request_timestamp":"2025-11-11T09:37:35.114Z","response_timestamp":"2025-11-11T09:37:35.594Z"}
+2025-11-11 15:08:48 - ZoopMCPServer - INFO - verify_vehicle_registration called with: {'vehicle_number': 'KA27EN8348', 'task_id': None}
+2025-11-11 15:08:48 - ZoopMCPServer - DEBUG - Starting vehicle verification for: KA27EN8348
+2025-11-11 15:08:48 - ZoopMCPServer - DEBUG - Generated task_id: rc_verify_20251111_150848
+2025-11-11 15:08:48 - ZoopMCPServer - INFO - Calling Zoop API for vehicle: KA27EN8348
+2025-11-11 15:08:48 - ZoopMCPServer - DEBUG - API URL: https://test.zoop.one/api/v1/in/vehicle/rc/advance
+2025-11-11 15:08:48 - ZoopMCPServer - DEBUG - Request payload: {
+  "mode": "sync",
+  "data": {
+    "vehicle_registration_number": "KA27EN8348",
+    "consent": "Y",
+    "consent_text": "RC Advance is Verified by user"
+  },
+  "task_id": "rc_verify_20251111_150848"
+}
+2025-11-11 15:08:49 - ZoopMCPServer - INFO - Zoop API response received in 1.00s - Status: 200
+2025-11-11 15:08:49 - ZoopMCPServer - DEBUG - API Response: {
+  "request_id": "ad7af75a-0eba-459f-8a6f-5f879d450ea5",
+  "task_id": "rc_verify_20251111_150848",
+  "group_id": "899e2067-2562-4dc6-b668-b0caf2f60fb9",
+  "success": true,
+  "response_code": "100",
+  "response_message": "Valid Authentication",
+  "metadata": {
+    "billable": "Y"
+  },
+  "result": {
+    "rc_blacklist_status": "NA",
+    "body_type_description": "MOTORCYCLE",
+    "rc_chassis_number": "ME3U3S5C2KK734111",
+    "father_name": "ABDULSATTAR",
+    "financer": "NA",
+    "insurance": {
+      "company": "Liberty General Insurance Limited",
+      "company_id": "NA",
+      "expiry_date": "08-Oct-2024",
+      "policy_number": "201250020219800199500001"
+    },
+    "national_permit_expiry_date": "NA",
+    "national_permit_issued_by": "NA",
+    "national_permit_number": "NA",
+    "norms_description": "BHARAT STAGE IV",
+    "vehicle_owner_number": "1",
+    "user_first_name": "NA",
+    "user_second_name": "NA",
+    "pincode": "NA",
+    "user_permanent_address": "JANATA COLONY,MOULALI GUDDA, SHIGGAON TOWN AND TALUK SHIGGAON, Haveri Karnataka 581205",
+    "rc_engine_number": "U3S5C2KK663913",
+    "rc_expiry_date": "23-Oct-2034",
+    "rc_fit_upto": "23-Oct-2034",
+    "rc_noc_details": "NA",
+    "rc_permit_expiry_date": "NA",
+    "rc_permit_issued_date": "NA",
+    "rc_permit_number": "NA",
+    "rc_permit_start_date": "NA",
+    "rc_permit_type": "NA",
+    "rc_pucc_expiry_date": "NA",
+    "rc_pucc_no": "NA",
+    "rc_registration_date": "24-Oct-2019",
+    "rc_registration_location": "HAVERI RTO, Karnataka",
+    "rc_registration_number": "KA27EN8348",
+    "rc_state_code": "KA",
+    "rc_status": "ACTIVE",
+    "rc_status_as_on": "11-Nov-2025",
+    "rc_tax_upto": "LTT",
+    "rc_source": "C",
+    "user_name": "ABDULLIYAKHAT SOUDAGAR ",
+    "user_present_address": "JANATA COLONY,MOULALI GUDDA, SHIGGAON TOWN AND TALUK SHIGGAON, Haveri Karnataka 581205",
+    "vehicle_category": "2WN",
+    "vehicle_class_description": "M-Cycle/Scooter(2WN)",
+    "vehicle_color": "SIGNALS STORMRIDER S",
+    "vehicle_cubic_capacity": "346",
+    "vehicle_fuel_description": "PETROL",
+    "vehicle_gross_weight": "350",
+    "vehicle_make_model": "CLASSIC 350 ABS",
+    "vehicle_maker_description": "ROYAL-ENFIELD (UNIT OF EICHER LTD)",
+    "vehicle_manufactured_date": "09/2019",
+    "vehicle_number_of_cylinders": "1",
+    "vehicle_seating_capacity": "2",
+    "vehicle_sleeper_capacity": "0",
+    "vehicle_stand_capacity": "0",
+    "vehicle_unladen_weight": "194",
+    "vehicle_wheelbase": "1390",
+    "vehicle_type": "2W",
+    "rc_commercial_status": "NO",
+    "rc_rto_code": "KA-27",
+    "vehicle_financed": "NA",
+    "month_year_remaining_for_insurance_exp": "1 years 1 months",
+    "insurance_expired": "Y",
+    "vehicle_fitness_expired": "N",
+    "vehicle_age": "6 years 0 months",
+    "city": "Haveri",
+    "state": "KARNATAKA",
+    "invoice_info": {
+      "purchase_date": "NA",
+      "purchase_amount": "NA",
+      "dealer_name": "NA",
+      "dealer_address": "NA"
+    },
+    "pdf_profile_file": "NA",
+    "vehicle_category_description": "TW"
+  },
+  "request_timestamp": "2025-11-11T09:38:49.495Z",
+  "response_timestamp": "2025-11-11T09:38:49.929Z"
+}
+2025-11-11 15:08:49 - ZoopMCPServer - INFO - ✅ Vehicle verified successfully: KA27EN8348
+2025-11-11 15:08:49 - ZoopMCPServer - INFO -   Owner: ABDULLIYAKHAT SOUDAGAR 
+2025-11-11 15:08:49 - ZoopMCPServer - INFO -   Vehicle: CLASSIC 350 ABS

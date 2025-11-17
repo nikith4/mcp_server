@@ -1,0 +1,106 @@
+2025-11-11 14:58:39 - ToolCalls - INFO - 🔧 Tool called: verify_vehicle_registration
+2025-11-11 14:58:39 - ToolCalls - INFO - ================================================================================
+2025-11-11 14:58:39 - ToolCalls - INFO - TOOL CALL: verify_vehicle_registration
+2025-11-11 14:58:39 - ToolCalls - INFO - INCOMING REQUEST: {
+  "vehicle_number": "KA27EN8348",
+  "task_id": null
+}
+2025-11-11 14:58:39 - ToolCalls - INFO - OUTGOING RESPONSE: SUCCESS
+2025-11-11 14:58:39 - ToolCalls - INFO -   Vehicle: KA27EN8348
+2025-11-11 14:58:39 - ToolCalls - INFO -   Response Code: 100
+2025-11-11 14:58:39 - ToolCalls - INFO -   Owner: ABDULLIYAKHAT SOUDAGAR 
+2025-11-11 14:58:39 - ToolCalls - INFO -   Insurance: Liberty General Insurance Limited
+2025-11-11 14:58:39 - ToolCalls - INFO -   Insurance Status: Active
+2025-11-11 14:58:39 - ToolCalls - INFO - ================================================================================
+2025-11-11 15:03:20 - ToolCalls - INFO - 🔧 Tool called: verify_vehicle_registration
+2025-11-11 15:03:21 - ToolCalls - INFO - ================================================================================
+2025-11-11 15:03:21 - ToolCalls - INFO - TOOL CALL: verify_vehicle_registration
+2025-11-11 15:03:21 - ToolCalls - INFO - INCOMING REQUEST: {
+  "vehicle_number": "KA27EN8348",
+  "task_id": null
+}
+2025-11-11 15:03:21 - ToolCalls - INFO - OUTGOING RESPONSE: SUCCESS
+2025-11-11 15:03:21 - ToolCalls - INFO -   Vehicle: KA27EN8348
+2025-11-11 15:03:21 - ToolCalls - INFO -   Response Code: 100
+2025-11-11 15:03:21 - ToolCalls - INFO -   Owner: ABDULLIYAKHAT SOUDAGAR 
+2025-11-11 15:03:21 - ToolCalls - INFO -   Insurance: Liberty General Insurance Limited
+2025-11-11 15:03:21 - ToolCalls - INFO -   Insurance Status: Active
+2025-11-11 15:03:21 - ToolCalls - INFO - ================================================================================
+2025-11-11 15:03:44 - ToolCalls - INFO - 🔧 Tool called: verify_vehicle_registration
+2025-11-11 15:03:45 - ToolCalls - INFO - ================================================================================
+2025-11-11 15:03:45 - ToolCalls - INFO - TOOL CALL: verify_vehicle_registration
+2025-11-11 15:03:45 - ToolCalls - INFO - INCOMING REQUEST: {
+  "vehicle_number": "KA27EN8348",
+  "task_id": null
+}
+2025-11-11 15:03:45 - ToolCalls - INFO - OUTGOING RESPONSE: SUCCESS
+2025-11-11 15:03:45 - ToolCalls - INFO -   Vehicle: KA27EN8348
+2025-11-11 15:03:45 - ToolCalls - INFO -   Response Code: 100
+2025-11-11 15:03:45 - ToolCalls - INFO -   Owner: ABDULLIYAKHAT SOUDAGAR 
+2025-11-11 15:03:45 - ToolCalls - INFO -   Insurance: Liberty General Insurance Limited
+2025-11-11 15:03:45 - ToolCalls - INFO -   Insurance Status: Active
+2025-11-11 15:03:45 - ToolCalls - INFO - ================================================================================
+2025-11-11 15:03:56 - ToolCalls - INFO - 🔧 Tool called: verify_vehicle_registration
+2025-11-11 15:03:57 - ToolCalls - INFO - ================================================================================
+2025-11-11 15:03:57 - ToolCalls - INFO - TOOL CALL: verify_vehicle_registration
+2025-11-11 15:03:57 - ToolCalls - INFO - INCOMING REQUEST: {
+  "vehicle_number": "KA27EN8348",
+  "task_id": null
+}
+2025-11-11 15:03:57 - ToolCalls - INFO - OUTGOING RESPONSE: SUCCESS
+2025-11-11 15:03:57 - ToolCalls - INFO -   Vehicle: KA27EN8348
+2025-11-11 15:03:57 - ToolCalls - INFO -   Response Code: 100
+2025-11-11 15:03:57 - ToolCalls - INFO -   Owner: ABDULLIYAKHAT SOUDAGAR 
+2025-11-11 15:03:57 - ToolCalls - INFO -   Insurance: Liberty General Insurance Limited
+2025-11-11 15:03:57 - ToolCalls - INFO -   Insurance Status: Active
+2025-11-11 15:03:57 - ToolCalls - INFO - ================================================================================
+2025-11-11 15:07:15 - ToolCalls - INFO - 🔧 Tool called: verify_vehicle_registration
+2025-11-11 15:07:15 - ToolCalls - INFO - ================================================================================
+2025-11-11 15:07:15 - ToolCalls - INFO - TOOL CALL: verify_vehicle_registration
+2025-11-11 15:07:15 - ToolCalls - INFO - INCOMING REQUEST: {
+  "vehicle_number": "KA27EN8348",
+  "task_id": null
+}
+2025-11-11 15:07:15 - ToolCalls - INFO - OUTGOING RESPONSE: SUCCESS
+2025-11-11 15:07:15 - ToolCalls - INFO -   Vehicle: KA27EN8348
+2025-11-11 15:07:15 - ToolCalls - INFO -   Response Code: 100
+2025-11-11 15:07:15 - ToolCalls - INFO -   Owner: ABDULLIYAKHAT SOUDAGAR 
+2025-11-11 15:07:15 - ToolCalls - INFO -   Insurance: Liberty General Insurance Limited
+2025-11-11 15:07:15 - ToolCalls - INFO -   Insurance Status: Active
+2025-11-11 15:07:15 - ToolCalls - INFO - ================================================================================
+2025-11-11 15:07:32 - ToolCalls - INFO - 🔧 Tool called: verify_vehicle_registration
+2025-11-11 15:07:33 - ToolCalls - INFO - ================================================================================
+2025-11-11 15:07:33 - ToolCalls - INFO - TOOL CALL: verify_vehicle_registration
+2025-11-11 15:07:33 - ToolCalls - INFO - INCOMING REQUEST: {
+  "vehicle_number": "KA27EN8438",
+  "task_id": null
+}
+2025-11-11 15:07:33 - ToolCalls - ERROR - OUTGOING RESPONSE: FAILED
+2025-11-11 15:07:33 - ToolCalls - ERROR -   Error: HTTP 503: {"request_id":"8de44ff4-6ddd-4085-9050-b3590db69d4e","task_id":"rc_verify_20251111_150732","group_id":"5f4602f5-80cf-40c3-9d82-edaed0e79735","success":false,"response_code":"108","response_message":"Source Error","metadata":{"billable":"N"},"result":null,"request_timestamp":"2025-11-11T09:37:32.875Z","response_timestamp":"2025-11-11T09:37:33.318Z"}
+2025-11-11 15:07:33 - ToolCalls - ERROR -   Error Type: http_error
+2025-11-11 15:07:33 - ToolCalls - INFO - ================================================================================
+2025-11-11 15:07:34 - ToolCalls - INFO - 🔧 Tool called: verify_vehicle_registration
+2025-11-11 15:07:35 - ToolCalls - INFO - ================================================================================
+2025-11-11 15:07:35 - ToolCalls - INFO - TOOL CALL: verify_vehicle_registration
+2025-11-11 15:07:35 - ToolCalls - INFO - INCOMING REQUEST: {
+  "vehicle_number": "KA27EN8438",
+  "task_id": null
+}
+2025-11-11 15:07:35 - ToolCalls - ERROR - OUTGOING RESPONSE: FAILED
+2025-11-11 15:07:35 - ToolCalls - ERROR -   Error: HTTP 503: {"request_id":"e010118a-3d72-433c-b918-93f29f42ad5d","task_id":"rc_verify_20251111_150734","group_id":"3f830c04-c60f-4ad6-83f7-6853e9f01523","success":false,"response_code":"108","response_message":"Source Error","metadata":{"billable":"N"},"result":null,"request_timestamp":"2025-11-11T09:37:35.114Z","response_timestamp":"2025-11-11T09:37:35.594Z"}
+2025-11-11 15:07:35 - ToolCalls - ERROR -   Error Type: http_error
+2025-11-11 15:07:35 - ToolCalls - INFO - ================================================================================
+2025-11-11 15:08:48 - ToolCalls - INFO - 🔧 Tool called: verify_vehicle_registration
+2025-11-11 15:08:49 - ToolCalls - INFO - ================================================================================
+2025-11-11 15:08:49 - ToolCalls - INFO - TOOL CALL: verify_vehicle_registration
+2025-11-11 15:08:49 - ToolCalls - INFO - INCOMING REQUEST: {
+  "vehicle_number": "KA27EN8348",
+  "task_id": null
+}
+2025-11-11 15:08:49 - ToolCalls - INFO - OUTGOING RESPONSE: SUCCESS
+2025-11-11 15:08:49 - ToolCalls - INFO -   Vehicle: KA27EN8348
+2025-11-11 15:08:49 - ToolCalls - INFO -   Response Code: 100
+2025-11-11 15:08:49 - ToolCalls - INFO -   Owner: ABDULLIYAKHAT SOUDAGAR 
+2025-11-11 15:08:49 - ToolCalls - INFO -   Insurance: Liberty General Insurance Limited
+2025-11-11 15:08:49 - ToolCalls - INFO -   Insurance Status: Active
+2025-11-11 15:08:49 - ToolCalls - INFO - ================================================================================
